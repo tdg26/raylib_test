@@ -1,0 +1,728 @@
+{
+  "accessors": [
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 2784,
+      "max": [
+        64.1167984008789,
+        4.3694000244140625,
+        8.53179931640625
+      ],
+      "min": [
+        -15.862199783325195,
+        -4.3694000244140625,
+        -11.12720012664795
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 33408,
+      "componentType": 5126,
+      "count": 2784,
+      "max": [
+        1.0,
+        1.0,
+        0.9962393045425415
+      ],
+      "min": [
+        -0.9996901154518127,
+        -1.0,
+        -0.9994734525680542
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 2784,
+      "max": [
+        0.9999998211860657,
+        0.999968409538269,
+        0.9999605417251587,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -0.9999975562095642,
+        -0.9998660683631897,
+        -1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2784,
+      "max": [
+        0.9991000294685364,
+        0.9991000294685364
+      ],
+      "min": [
+        0.0010999999940395355,
+        0.0012000203132629395
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5125,
+      "count": 11997,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 66816,
+      "componentType": 5126,
+      "count": 506,
+      "max": [
+        3.0236761569976807,
+        1.4113998413085938,
+        4.326678276062012
+      ],
+      "min": [
+        -5.783524036407471,
+        -1.4082000255584717,
+        1.4350782632827759
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 72888,
+      "componentType": 5126,
+      "count": 506,
+      "max": [
+        0.9905305504798889,
+        0.9722574949264526,
+        0.9804600477218628
+      ],
+      "min": [
+        -0.9840147495269775,
+        -0.9708559513092041,
+        -0.9790455102920532
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 4,
+      "byteOffset": 44544,
+      "componentType": 5126,
+      "count": 506,
+      "max": [
+        0.9762810468673706,
+        0.99912428855896,
+        0.995471179485321,
+        1.0
+      ],
+      "min": [
+        -0.9745875597000122,
+        -0.9999455213546753,
+        -0.9997567534446716,
+        1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 22272,
+      "componentType": 5126,
+      "count": 506,
+      "max": [
+        1.0,
+        0.9908999800682068
+      ],
+      "min": [
+        0.0,
+        0.009100019931793213
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 47988,
+      "componentType": 5125,
+      "count": 2268,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 17,
+      "max": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.1873813420534134,
+        0.0,
+        1.0,
+        0.0,
+        5.452400207519531,
+        0.0,
+        0.5501999855041504,
+        1.0
+      ],
+      "min": [
+        0.9822872877120972,
+        0.0,
+        -0.1873813420534134,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9822872877120972,
+        0.0,
+        -45.381370544433594,
+        0.0,
+        -7.194573879241943,
+        1.0
+      ],
+      "type": "MAT4"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5123,
+      "count": 2784,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "byteOffset": 52640,
+      "componentType": 5126,
+      "count": 2784,
+      "max": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 22272,
+      "componentType": 5123,
+      "count": 506,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "byteOffset": 97184,
+      "componentType": 5126,
+      "count": 506,
+      "max": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "min": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "type": "VEC4"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "irons3th (https://sketchfab.com/irons3th)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/super-shotgun-2fe49ac5dd054b4c9836e88b25e9ce24",
+      "title": "Super Shotgun"
+    },
+    "generator": "Sketchfab-16.28.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 26320,
+      "byteStride": 8,
+      "name": "shortBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 57060,
+      "byteOffset": 26320,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 26320,
+      "byteOffset": 83380,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 78960,
+      "byteOffset": 109700,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 105280,
+      "byteOffset": 188660,
+      "byteStride": 16,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1088,
+      "byteOffset": 293940,
+      "name": "floatBufferViews"
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 295028,
+      "uri": "scene.bin"
+    }
+  ],
+  "extensionsRequired": [
+    "KHR_materials_pbrSpecularGlossiness"
+  ],
+  "extensionsUsed": [
+    "KHR_materials_pbrSpecularGlossiness"
+  ],
+  "images": [
+    {
+      "uri": "textures/models_weapons_double_barrel_sg_double_barrel_sg_diffuse.png"
+    },
+    {
+      "uri": "textures/models_weapons_double_barrel_sg_double_barrel_sg_specularGlossiness.png"
+    },
+    {
+      "uri": "textures/models_weapons_double_barrel_sg_double_barrel_sg_normal.png"
+    },
+    {
+      "uri": "textures/models_weapons_ammo_db_shell_diffuse.png"
+    },
+    {
+      "uri": "textures/models_weapons_ammo_db_shell_specularGlossiness.png"
+    },
+    {
+      "uri": "textures/models_weapons_ammo_db_shell_normal.png"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_pbrSpecularGlossiness": {
+          "diffuseFactor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "diffuseTexture": {
+            "index": 0
+          },
+          "glossinessFactor": 1.0,
+          "specularFactor": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "specularGlossinessTexture": {
+            "index": 1
+          }
+        }
+      },
+      "name": "models_weapons_double_barrel_sg_double_barrel_sg",
+      "normalTexture": {
+        "index": 2
+      }
+    },
+    {
+      "doubleSided": true,
+      "extensions": {
+        "KHR_materials_pbrSpecularGlossiness": {
+          "diffuseFactor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "diffuseTexture": {
+            "index": 3
+          },
+          "glossinessFactor": 1.0,
+          "specularFactor": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "specularGlossinessTexture": {
+            "index": 4
+          }
+        }
+      },
+      "name": "models_weapons_ammo_db_shell",
+      "normalTexture": {
+        "index": 5
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "PorterMesh0_models_weapons_double_barrel_sg_double_barrel_sg_0",
+      "primitives": [
+        {
+          "attributes": {
+            "JOINTS_0": 11,
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TANGENT": 2,
+            "TEXCOORD_0": 3,
+            "WEIGHTS_0": 12
+          },
+          "indices": 4,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "PorterMesh1_models_weapons_ammo_db_shell_0",
+      "primitives": [
+        {
+          "attributes": {
+            "JOINTS_0": 13,
+            "NORMAL": 6,
+            "POSITION": 5,
+            "TANGENT": 7,
+            "TEXCOORD_0": 8,
+            "WEIGHTS_0": 14
+          },
+          "indices": 9,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.009999999776482582,
+        0.0,
+        0.0,
+        -0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "64c5987217064174afbf578e0e5a4b10.fbx"
+    },
+    {
+      "children": [
+        3
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        4
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Joints"
+    },
+    {
+      "children": [
+        5,
+        22,
+        23
+      ],
+      "name": "Object_4"
+    },
+    {
+      "children": [
+        6,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "name": "_rootJoint"
+    },
+    {
+      "children": [
+        7
+      ],
+      "name": "gunroot_00"
+    },
+    {
+      "children": [
+        8,
+        10
+      ],
+      "name": "base_01",
+      "translation": [
+        -10.635952949523926,
+        0.0,
+        -3.3048555850982666
+      ]
+    },
+    {
+      "children": [
+        9
+      ],
+      "name": "hinge_02",
+      "translation": [
+        22.771352767944336,
+        -1.5407439555097887e-32,
+        3.74625563621521
+      ]
+    },
+    {
+      "name": "buckle_03",
+      "translation": [
+        33.2459716796875,
+        -3.0814879110195774e-33,
+        -0.7179414629936218
+      ]
+    },
+    {
+      "children": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "name": "handle_04",
+      "translation": [
+        10.635952949523926,
+        0.0,
+        3.3048555850982666
+      ]
+    },
+    {
+      "name": "trigger_05",
+      "translation": [
+        -5.452400207519531,
+        0.0,
+        -0.5501999855041504
+      ]
+    },
+    {
+      "name": "release_06",
+      "rotation": [
+        -7.380573740237382e-35,
+        -0.09410834312438965,
+        -7.80782908776845e-34,
+        0.9955620765686035
+      ],
+      "translation": [
+        -5.217818260192871,
+        0.0,
+        6.328955173492432
+      ]
+    },
+    {
+      "name": "shell1_07",
+      "translation": [
+        -1.248124122619629,
+        0.0,
+        2.8822782039642334
+      ]
+    },
+    {
+      "name": "shell2_08",
+      "translation": [
+        -1.248124122619629,
+        0.0,
+        2.8822782039642334
+      ]
+    },
+    {
+      "name": "shellspent1_09",
+      "translation": [
+        -1.248124122619629,
+        0.0,
+        2.8822782039642334
+      ]
+    },
+    {
+      "name": "shellspent2_010",
+      "translation": [
+        -1.248124122619629,
+        0.0,
+        2.8822782039642334
+      ]
+    },
+    {
+      "name": "porter_bone_11_011"
+    },
+    {
+      "name": "porter_bone_12_012"
+    },
+    {
+      "name": "porter_bone_13_013"
+    },
+    {
+      "name": "porter_bone_14_014"
+    },
+    {
+      "name": "porter_bone_15_015"
+    },
+    {
+      "mesh": 0,
+      "name": "Object_22",
+      "skin": 0
+    },
+    {
+      "mesh": 1,
+      "name": "Object_23",
+      "skin": 0
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "skins": [
+    {
+      "inverseBindMatrices": 10,
+      "joints": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "skeleton": 5
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    }
+  ]
+}
